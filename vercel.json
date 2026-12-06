@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://145.241.187.64.sslip.io/neobank-api/api/$1"
+      "destination": "https://145.241.187.64.sslip.io/api/$1"
     },
     {
       "source": "/(.*)",
