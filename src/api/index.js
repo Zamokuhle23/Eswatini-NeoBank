@@ -4,6 +4,7 @@ api.interceptors.request.use((config) => { const token = localStorage.getItem('n
 export const register = (data) => api.post('/auth/register/', data)
 export const login = (data) => api.post('/auth/login/', data)
 export const wallet = () => api.get('/wallet/')
+export const createReceiveSession = (data) => api.post('/wallet/receive-session/', data)
 export const verifySession = (data) => api.post('/wallet/verify-session/', data)
 export const consumeSession = (data) => api.post('/wallet/consume-session/', data)
 export const sendTransfer = (data) => api.post('/wallet/send/', data)
