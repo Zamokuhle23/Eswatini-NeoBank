@@ -8,4 +8,8 @@ export const createReceiveSession = (data) => api.post('/wallet/receive-session/
 export const verifySession = (data) => api.post('/wallet/verify-session/', data)
 export const consumeSession = (data) => api.post('/wallet/consume-session/', data)
 export const createOnlineCode = (data) => api.post('/wallet/online-codes/', data)
+export const getOnlineSchedules = () => api.get('/wallet/online-schedules/')
+export const cancelOnlineSchedule = (id) => api.post(`/wallet/online-schedules/${id}/cancel/`)
+export const getOnlineMandates = () => api.get('/wallet/online-mandates/')
+export const revokeOnlineMandate = (id) => api.post(`/wallet/online-mandates/${id}/revoke/`)
 export const sendTransfer = (data) => api.post('/wallet/send/', data)
